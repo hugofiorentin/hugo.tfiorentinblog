@@ -1,0 +1,240 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6fa;
+    color: #222;
+    line-height: 1.6;
+    transition: .4s;
+}
+
+/* ==========================
+   DARK MODE
+========================== */
+
+.dark-mode{
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .menu{
+    background-color: #1e1e1e;
+}
+
+.dark-mode #titulo1,
+.dark-mode #titulo2{
+    color: white;
+}
+
+.dark-mode .post-card{
+    background-color: #1f1f1f;
+}
+
+.dark-mode footer{
+    background-color: #1e1e1e;
+}
+/* ==========================
+   MENU
+========================== */
+
+.menu{
+    background: white;
+
+    padding: 20px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,.1);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.menu ul{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    list-style: none;
+}
+
+.menu a{
+    display: inline-block;
+
+    padding: 12px 24px;
+
+    background: linear-gradient(
+        135deg,
+        #948e9e,
+        #f10000
+    );
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 4px 12px hsla(261, 44%, 20%, 0.25);
+
+    transition: all .3s ease;
+}
+
+.menu a:hover{
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 18px rgba(39, 55, 88, 0.4);
+}
+
+.menu a:active{
+    transform: scale(.95);
+}
+
+/* ==========================
+   GALERIA
+========================== */
+
+.imagens2{
+    max-width: 1300px;
+
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    padding: 20px;
+}
+
+.imagens2 img{
+    width: 320px;
+    height: 320px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(39, 55, 88, 0.4);
+
+    transition: .3s;
+}
+/* ==========================
+   BOTÃO TEMA
+========================== */
+
+#temaBtn{
+    position: fixed;
+
+    right: 20px;
+    bottom: 20px;
+
+    width: 65px;
+    height: 65px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: linear-gradient(135deg,#f10000,#2563eb);
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px rgba(39, 55, 88, 0.4);
+
+    transition: .3s;
+}
+
+#temaBtn:hover{
+    transform: scale(1.1);
+}
+
+#iconeTema{
+    width: 35px;
+}
+
+/* ==========================
+   INSTAGRAM
+========================== */
+
+#logoinstagram{
+    position: fixed;
+
+    left: 15px;
+    bottom: 100px;
+
+    width: 60px;
+    height: 60px;
+
+    transition: .3s;
+}
+
+#logoinstagram:hover{
+    transform: scale(1.1);
+}
+
+/* ==========================
+   MÚSICAS
+========================== */
+
+.playlist{
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding: 20px;
+}
+
+.playlist iframe{
+
+    width: 100%;
+
+    height: 152px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 15px rgba(39, 55, 88, 0.4);
+
+    transition: .3s;
+}
+
+.playlist iframe:hover{
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(39, 55, 88, 0.4);
+}
+
+.dark-mode #titulo-musicas{
+
+    color: white;
+}
